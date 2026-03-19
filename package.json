@@ -1,0 +1,44 @@
+{
+  "name": "test-boiler",
+  "version": "1.0.0",
+  "description": "A production-ready HTML boilerplate project",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -c-1",
+    "lint": "npm run lint:html && npm run lint:css && npm run lint:js",
+    "lint:html": "npx htmlhint \"**/*.html\"",
+    "lint:css": "npx stylelint \"**/*.css\"",
+    "lint:js": "npx eslint \"**/*.js\"",
+    "format": "npx prettier --write \"**/*.{html,css,js,json,md}\"",
+    "format:check": "npx prettier --check \"**/*.{html,css,js,json,md}\"",
+    "validate": "npm run lint && npm run format:check"
+  },
+  "keywords": [
+    "html",
+    "boilerplate",
+    "template",
+    "starter",
+    "web-development"
+  ],
+  "author": "Test Boiler",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.50.0",
+    "htmlhint": "^1.1.4",
+    "http-server": "^14.1.1",
+    "prettier": "^3.0.3",
+    "stylelint": "^15.10.3",
+    "stylelint-config-standard": "^34.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/test-boiler.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/test-boiler/issues"
+  },
+  "homepage": "https://github.com/yourusername/test-boiler#readme"
+}

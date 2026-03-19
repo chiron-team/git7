@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Test Boiler - A production-ready HTML boilerplate project">
+    <meta name="keywords" content="html, boilerplate, web development">
+    <meta name="author" content="Test Boiler">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Test Boiler">
+    <meta property="og:description" content="A production-ready HTML boilerplate project">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com">
+    <meta property="og:image" content="/assets/images/og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Test Boiler">
+    <meta name="twitter:description" content="A production-ready HTML boilerplate project">
+    <meta name="twitter:image" content="/assets/images/twitter-card.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/css/reset.css">
+    <link rel="stylesheet" href="/css/variables.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="/css/styles.css" as="style">
+    <link rel="preload" href="/js/main.js" as="script">
+    
+    <title>Test Boiler - HTML Boilerplate</title>
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="container">
+            <nav class="nav" role="navigation" aria-label="Main navigation">
+                <div class="nav__brand">
+                    <a href="/" class="nav__logo">Test Boiler</a>
+                </div>
+                <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span class="nav__toggle-icon"></span>
+                </button>
+                <ul class="nav__menu" role="menubar">
+                    <li class="nav__item" role="none">
+                        <a href="#home" class="nav__link" role="menuitem">Home</a>
+                    </li>
+                    <li class="nav__item" role="none">
+                        <a href="#features" class="nav__link" role="menuitem">Features</a>
+                    </li>
+                    <li class="nav__item" role="none">
+                        <a href="#about" class="nav__link" role="menuitem">About</a>
+                    </li>
+                    <li class="nav__item" role="none">
+                        <a href="#contact" class="nav__link" role="menuitem">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content" class="main" role="main">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <h1 id="hero-title" class="hero__title">Welcome to Test Boiler</h1>
+                <p class="hero__subtitle">A production-ready HTML boilerplate for modern web development</p>
+                <div class="hero__actions">
+                    <button class="btn btn--primary" aria-label="Get started with Test Boiler">Get Started</button>
+                    <button class="btn btn--secondary" aria-label="Learn more about Test Boiler">Learn More</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Features Section -->
+        <section id="features" class="features" aria-labelledby="features-title">
+            <div class="container">
+                <h2 id="features-title" class="section__title">Features</h2>
+                <div class="features__grid">
+                    <article class="feature-card">
+                        <div class="feature-card__icon" aria-hidden="true">🚀</div>
+                        <h3 class="feature-card__title">Fast & Lightweight</h3>
+                        <p class="feature-card__description">
+                            Optimized for performance with minimal dependencies and fast load times.
+                        </p>
+                    </article>
+                    
+                    <article class="feature-card">
+                        <div class="feature-card__icon" aria-hidden="true">📱</div>
+                        <h3 class="feature-card__title">Responsive Design</h3>
+                        <p class="feature-card__description">
+                            Mobile-first approach ensuring great experience on all devices.
+                        </p>
+                    </article>
+                    
+                    <article class="feature-card">
+                        <div class="feature-card__icon" aria-hidden="true">♿</div>
+                        <h3 class="feature-card__title">Accessible</h3>
+                        <p class="feature-card__description">
+                            Built with WCAG 2.1 AA compliance and semantic HTML.
+                        </p>
+                    </article>
+                    
+                    <article class="feature-card">
+                        <div class="feature-card__icon" aria-hidden="true">🎨</div>
+                        <h3 class="feature-card__title">Modern CSS</h3>
+                        <p class="feature-card__description">
+                            CSS custom properties, Grid, and Flexbox for modern layouts.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section id="about" class="about" aria-labelledby="about-title">
+            <div class="container">
+                <h2 id="about-title" class="section__title">About This Project</h2>
+                <div class="about__content">
+                    <p>
+                        Test Boiler is a comprehensive HTML boilerplate designed for modern web development. 
+                        It incorporates industry best practices, accessibility standards, and performance 
+                        optimizations to give you a solid foundation for your next project.
+                    </p>
+                    <p>
+                        Whether you're building a simple landing page or a complex web application, 
+                        this boilerplate provides the structure and tools you need to get started quickly.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3 class="footer__title">Test Boiler</h3>
+                    <p class="footer__text">
+                        Building better web experiences with modern HTML.
+                    </p>
+                </div>
+                
+                <div class="footer__section">
+                    <h3 class="footer__title">Quick Links</h3>
+                    <ul class="footer__links">
+                        <li><a href="#home" class="footer__link">Home</a></li>
+                        <li><a href="#features" class="footer__link">Features</a></li>
+                        <li><a href="#about" class="footer__link">About</a></li>
+                        <li><a href="#contact" class="footer__link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h3 class="footer__title">Resources</h3>
+                    <ul class="footer__links">
+                        <li><a href="/docs" class="footer__link">Documentation</a></li>
+                        <li><a href="https://github.com" class="footer__link" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li><a href="#" class="footer__link">License</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    &copy; <span id="current-year"></span> Test Boiler. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="/js/utils.js"></script>
+    <script src="/js/main.js" type="module"></script>
+    
+    <!-- No JavaScript Fallback -->
+    <noscript>
+        <div class="noscript-warning">
+            <p>For the best experience, please enable JavaScript in your browser.</p>
+        </div>
+    </noscript>
+</body>
+</html>
