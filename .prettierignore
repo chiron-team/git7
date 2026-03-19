@@ -4,15 +4,15 @@ node_modules/
 # Build outputs
 dist/
 build/
-out/
-
-# Package files
-package-lock.json
-yarn.lock
-pnpm-lock.yaml
+*.min.css
+*.min.js
 
 # Logs
 *.log
 
+# OS files
+.DS_Store
+
 # Cache
 .cache/
+.parcel-cache/

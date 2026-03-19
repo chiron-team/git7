@@ -1,35 +1,38 @@
 # Test Boiler
 
-A production-ready HTML boilerplate project with modern best practices.
+A production-ready HTML boilerplate project with modern best practices, accessibility features, and development tooling.
 
 ## Features
 
-- Clean, semantic HTML5 structure
-- CSS with modern reset and custom properties
-- Vanilla JavaScript with ES6+ modules
-- Responsive design with mobile-first approach
-- SEO optimized with meta tags
-- Accessibility best practices (ARIA, semantic HTML)
-- Performance optimized (lazy loading, efficient asset loading)
-- Development tools (linting, formatting)
+- Semantic HTML5 structure
+- Mobile-first responsive design
+- Accessibility (WCAG 2.1) compliant
+- SEO optimized meta tags
+- Modern CSS with CSS variables
+- Performance optimized
+- Cross-browser compatible
+- Development tooling (linting, formatting)
 
 ## Project Structure
 
 ```
 .
-├── index.html          # Main entry point
+├── index.html          # Main HTML file
 ├── css/
-│   ├── reset.css      # CSS reset for browser consistency
-│   ├── variables.css  # CSS custom properties
-│   └── styles.css     # Main stylesheet
+│   ├── styles.css      # Main stylesheet
+│   ├── reset.css       # CSS reset/normalize
+│   └── variables.css   # CSS custom properties
 ├── js/
-│   ├── main.js        # Main JavaScript entry point
-│   └── utils.js       # Utility functions
+│   └── main.js         # Main JavaScript file
 ├── assets/
-│   ├── images/        # Image assets
-│   └── fonts/         # Custom fonts
-├── favicon.ico        # Favicon
-└── docs/              # Documentation
+│   ├── images/         # Image files
+│   └── fonts/          # Custom fonts
+├── .editorconfig       # Editor configuration
+├── .htmlhintrc         # HTML linting rules
+├── .stylelintrc.json   # CSS linting rules
+├── .gitignore          # Git ignore rules
+├── package.json        # Node package configuration
+└── README.md           # Project documentation
 ```
 
 ## Getting Started
@@ -37,73 +40,106 @@ A production-ready HTML boilerplate project with modern best practices.
 ### Prerequisites
 
 - A modern web browser (Chrome, Firefox, Safari, Edge)
-- A local web server (optional but recommended)
+- A code editor (VS Code, Sublime Text, etc.)
+- Node.js (optional, for development tools)
 
-### Running the Project
+### Installation
 
-#### Option 1: Simple File Opening
-Simply open `index.html` in your web browser.
+1. Clone or download this repository
+2. Open `index.html` in your web browser
+3. Start editing the files to build your project
 
-#### Option 2: Using Python's Built-in Server
+### Development Tools (Optional)
+
+If you want to use the linting and formatting tools:
+
 ```bash
-# Python 3
-python -m http.server 8000
+# Install dependencies
+npm install
 
-# Python 2
-python -m SimpleHTTPServer 8000
-```
+# Run HTML linter
+npm run lint:html
 
-Then navigate to `http://localhost:8000`
+# Run CSS linter
+npm run lint:css
 
-#### Option 3: Using Node.js http-server
-```bash
-npx http-server -p 8000
-```
-
-#### Option 4: Using VS Code Live Server
-Install the "Live Server" extension and click "Go Live" in the status bar.
-
-## Development
-
-### Code Style
-
-This project uses:
-- **Prettier** for code formatting
-- **ESLint** for JavaScript linting
-- **Stylelint** for CSS linting
-
-Run linting:
-```bash
+# Run all linters
 npm run lint
-```
 
-Format code:
-```bash
+# Format code
 npm run format
 ```
 
-### Best Practices
+## Usage
 
-- Use semantic HTML5 elements
-- Follow BEM methodology for CSS class naming
-- Keep JavaScript modular and maintainable
-- Ensure accessibility (WCAG 2.1 AA compliance)
-- Optimize images and assets before adding
-- Test across different browsers and devices
+### Local Development
+
+Simply open `index.html` in your browser, or use a local development server:
+
+```bash
+# Using Python 3
+python -m http.server 8000
+
+# Using Node.js (http-server)
+npx http-server
+
+# Using PHP
+php -S localhost:8000
+```
+
+Then navigate to `http://localhost:8000` in your browser.
+
+### Deployment
+
+This static HTML project can be deployed to any web hosting service:
+
+- GitHub Pages
+- Netlify
+- Vercel
+- AWS S3
+- Any traditional web host
 
 ## Browser Support
 
-- Chrome (last 2 versions)
-- Firefox (last 2 versions)
-- Safari (last 2 versions)
-- Edge (last 2 versions)
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+- Mobile browsers (iOS Safari, Chrome Mobile)
 
-## Performance
+## Best Practices Included
 
-- Minimal CSS and JavaScript
-- Optimized asset loading
-- No external dependencies
-- Fast initial page load
+- ✅ Semantic HTML5 elements
+- ✅ Proper document structure
+- ✅ Meta tags for SEO and social sharing
+- ✅ Responsive viewport configuration
+- ✅ Accessibility attributes (ARIA labels, alt text)
+- ✅ CSS custom properties for theming
+- ✅ Mobile-first responsive design
+- ✅ Performance optimization (async scripts, preloading)
+- ✅ Cross-browser compatibility
+
+## Customization
+
+### Colors
+
+Edit CSS variables in `css/variables.css` to customize the color scheme:
+
+```css
+:root {
+  --primary-color: #007bff;
+  --secondary-color: #6c757d;
+  /* ... more variables */
+}
+```
+
+### Content
+
+Edit `index.html` to add your content while maintaining the semantic structure.
+
+### Styling
+
+Modify `css/styles.css` to customize the appearance of your site.
 
 ## License
 
@@ -111,8 +147,4 @@ MIT License - feel free to use this boilerplate for any project.
 
 ## Contributing
 
-1. Fork the repository
-2. Create your feature branch
-3. Commit your changes
-4. Push to the branch
-5. Open a pull request
+Contributions are welcome! Please feel free to submit a Pull Request.

@@ -1,37 +1,47 @@
-/*
- * CSS Reset
- * Based on modern CSS reset principles
+/**
+ * CSS Reset / Normalize
+ * A modern CSS reset for consistent cross-browser styling
  */
 
 /* Box sizing rules */
 *,
 *::before,
 *::after {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 /* Remove default margin and padding */
 * {
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
 }
 
 /* Set core root defaults */
 html {
-    scroll-behavior: smooth;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-}
-
-html:focus-within {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 /* Set core body defaults */
 body {
-    min-height: 100vh;
-    text-rendering: optimizeSpeed;
-    line-height: 1.5;
+  min-height: 100vh;
+  text-rendering: optimizeSpeed;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove list styles on ul, ol elements with a list role */
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
 }
 
 /* Make images easier to work with */
@@ -40,9 +50,9 @@ picture,
 video,
 canvas,
 svg {
-    display: block;
-    max-width: 100%;
-    height: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 /* Inherit fonts for inputs and buttons */
@@ -50,62 +60,88 @@ input,
 button,
 textarea,
 select {
-    font: inherit;
+  font: inherit;
+  color: inherit;
 }
 
 /* Remove default button styles */
 button {
-    background: none;
-    border: none;
-    cursor: pointer;
-}
-
-/* Remove list styles on ul, ol elements with a list role */
-ul[role='list'],
-ol[role='list'] {
-    list-style: none;
+  background: none;
+  border: none;
+  cursor: pointer;
 }
 
 /* Remove all animations, transitions and smooth scroll for people that prefer not to see them */
 @media (prefers-reduced-motion: reduce) {
-    html:focus-within {
-        scroll-behavior: auto;
-    }
-    
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-    }
+  html {
+    scroll-behavior: auto;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
-/* Remove default anchor styling */
-a {
-    text-decoration: none;
-    color: inherit;
+/* Remove built-in form typography styles */
+input,
+button,
+textarea,
+select {
+  margin: 0;
 }
 
-/* Make sure textareas without a rows attribute are not tiny */
-textarea:not([rows]) {
-    min-height: 10em;
+/* Remove default textarea resize */
+textarea {
+  resize: vertical;
 }
 
-/* Prevent overflow from long words */
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p {
-    overflow-wrap: break-word;
+/* Remove spinners from number inputs */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 
-/* Create a root stacking context */
-#root,
-#__next {
-    isolation: isolate;
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+/* Improve consistency of default fonts */
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 100%;
+  line-height: 1.15;
+}
+
+/* Remove the default vertical scrollbar in IE */
+textarea {
+  overflow: auto;
+}
+
+/* Make sure disabled buttons don't get the pointer cursor */
+:disabled {
+  cursor: not-allowed;
+}
+
+/* Remove focus outline for mouse users, keep for keyboard users */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* Ensure SVGs are properly sized */
+svg {
+  fill: currentColor;
 }

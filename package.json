@@ -1,26 +1,27 @@
 {
   "name": "test-boiler",
   "version": "1.0.0",
-  "description": "A production-ready HTML boilerplate project",
+  "description": "A production-ready HTML boilerplate with modern best practices",
   "main": "index.html",
   "scripts": {
-    "start": "npx http-server -p 8000 -c-1",
+    "start": "npx http-server -p 8000 -o",
     "lint": "npm run lint:html && npm run lint:css && npm run lint:js",
-    "lint:html": "npx htmlhint \"**/*.html\"",
-    "lint:css": "npx stylelint \"**/*.css\"",
-    "lint:js": "npx eslint \"**/*.js\"",
-    "format": "npx prettier --write \"**/*.{html,css,js,json,md}\"",
-    "format:check": "npx prettier --check \"**/*.{html,css,js,json,md}\"",
-    "validate": "npm run lint && npm run format:check"
+    "lint:html": "htmlhint *.html",
+    "lint:css": "stylelint \"**/*.css\"",
+    "lint:js": "eslint \"**/*.js\"",
+    "format": "prettier --write \"**/*.{html,css,js,json,md}\"",
+    "validate": "npm run lint && npm run format"
   },
   "keywords": [
     "html",
     "boilerplate",
     "template",
     "starter",
-    "web-development"
+    "responsive",
+    "accessible",
+    "semantic"
   ],
-  "author": "Test Boiler",
+  "author": "Your Name",
   "license": "MIT",
   "devDependencies": {
     "eslint": "^8.50.0",
@@ -30,15 +31,9 @@
     "stylelint": "^15.10.3",
     "stylelint-config-standard": "^34.0.0"
   },
-  "engines": {
-    "node": ">=14.0.0"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/yourusername/test-boiler.git"
-  },
-  "bugs": {
-    "url": "https://github.com/yourusername/test-boiler/issues"
-  },
-  "homepage": "https://github.com/yourusername/test-boiler#readme"
+  "browserslist": [
+    "last 2 versions",
+    "> 1%",
+    "not dead"
+  ]
 }
